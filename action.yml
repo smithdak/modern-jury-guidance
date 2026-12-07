@@ -46,13 +46,24 @@ runs:
       shell: bash
       env:
         DISABLE_TELEMETRY: "1"
+        ACTION_PATH: ${{ github.action_path }}
         INPUT_TARGET: ${{ inputs.target-path }}
         INPUT_FORMAT: ${{ inputs.format }}
         INPUT_SARIF_FILE: ${{ inputs.sarif-file }}
         INPUT_FAIL_ON_FINDINGS: ${{ inputs.fail-on-findings }}
         INPUT_MIN_SCORE: ${{ inputs.min-score }}
       run: |
-        CLI="${{ github.action_path }}/skills/modern-jury-guidance/modern-jury.mjs"
+        set -euo pipefail
+        case "$INPUT_FORMAT" in
+          text|json|markdown|sarif) ;;
+          *) echo "Invalid format '$INPUT_FORMAT'. Expected text, json, markdown, or sarif." >&2; exit 1 ;;
+        esac
+        case "$INPUT_FAIL_ON_FINDINGS" in
+          true|false) ;;
+          *) echo "Invalid fail-on-findings '$INPUT_FAIL_ON_FINDINGS'. Expected true or false." >&2; exit 1 ;;
+        esac
+
+        CLI="$ACTION_PATH/skills/modern-jury-guidance/modern-jury.mjs"
         TMP_JSON="$(mktemp)"
         trap 'rm -f "$TMP_JSON"' EXIT
         node "$CLI" ethics-scan "$INPUT_TARGET" --format json --out "$TMP_JSON" >/dev/null

@@ -6,6 +6,7 @@ import { loadAllGuides, loadAllTemplates } from "../rag/corpus.ts";
 import { COMPLIANCE_RULES } from "../scanner/rules.ts";
 import { parseYamlFrontmatter, validateGuideFrontmatter } from "../utils/frontmatter.ts";
 import { validateGuideRefs } from "../utils/guide-refs.ts";
+import { renderDocsHtml } from "./docs-template.ts";
 
 const EXPECTED_GUIDES_BY_CATEGORY: Record<string, string[]> = {
   "foundations-ethics-privilege": [
@@ -421,6 +422,27 @@ export function validateRepo(repoRoot: string): { errors: string[]; checksPassed
     }
     if (/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u.test(html)) {
       errors.push("docs/index.html contains emoji icons — forbidden by DESIGN.md inline-SVG rule.");
+    }
+    if (!html.includes("connect-src 'none'")) {
+      errors.push("docs/index.html is missing browser-enforced offline CSP (connect-src 'none').");
+    } else {
+      checksPassed += 1;
+    }
+    if (!html.includes('<meta name="referrer" content="no-referrer">')) {
+      errors.push("docs/index.html is missing strict no-referrer meta policy.");
+    } else {
+      checksPassed += 1;
+    }
+    const themeColorMatches = html.match(/<meta\s+name="theme-color"/g) ?? [];
+    if (themeColorMatches.length !== 1) {
+      errors.push(`docs/index.html must contain exactly 1 <meta name="theme-color"> tag, found ${themeColorMatches.length}.`);
+    } else {
+      checksPassed += 1;
+    }
+    if (html.replace(/\r\n/g, "\n") !== renderDocsHtml().replace(/\r\n/g, "\n")) {
+      errors.push("docs/index.html is out of sync with src/build/docs-template.ts. Run npm run build:docs.");
+    } else {
+      checksPassed += 1;
     }
     if (!fs.existsSync(docsJsonPath) || !fs.existsSync(docsJsPath)) {
       errors.push("docs/ must contain both data.json and data.js for GitHub Pages and file:// parity.");

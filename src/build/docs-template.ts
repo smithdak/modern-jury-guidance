@@ -8,6 +8,8 @@ export function renderDocsHtml(): string {
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" id="theme-color-meta" content="#ffffff">
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; font-src 'none'; object-src 'none'; media-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none';">
+  <meta name="referrer" content="no-referrer">
   <title>Modern Jury Guidance — Offline Courthouse Workbench, 50 Playbooks &amp; Ethics Scanner</title>
   <meta name="description" content="100% offline, zero-code jury consulting workbench for Associate Jury Consultants: scrub juror PII before AI (ABA 512), analyze mock trials, run live voir dire strike grids with Batson / CA CCP § 231.7 guards, audit SJQs, and consult 50 ASTC/ABA playbooks.">
   <link rel="canonical" href="https://smithdak.github.io/modern-jury-guidance/">

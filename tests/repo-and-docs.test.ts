@@ -5,6 +5,7 @@ import test from "node:test";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
 import { ALL_12_MANIFESTS, validateRepo } from "../src/build/validate-repo.ts";
+import { renderDocsHtml } from "../src/build/docs-template.ts";
 import { analyzeMockTrialCsv } from "../src/engines/mock-analyze.ts";
 import { redactForAi } from "../src/engines/redact.ts";
 import { renderTemplateMarkdown, renderWordDocHtml } from "../src/engines/scaffold-render.ts";
@@ -47,6 +48,20 @@ test("Offline browser workbench docs/ satisfies zero-CDN, zero-innerHTML, zero-t
   assert.match(html, /tabular-nums/);
   assert.match(html, /td\[data-label\]::before/);
   assert.match(html, /<script src="\.\/data\.js"><\/script>/);
+  assert.equal(html.replace(/\r\n/g, "\n"), renderDocsHtml().replace(/\r\n/g, "\n"));
+  assert.match(html, /connect-src 'none'/);
+  assert.match(html, /font-src 'none'/);
+  assert.match(html, /object-src 'none'/);
+  assert.match(html, /<meta name="referrer" content="no-referrer">/);
+  assert.equal((html.match(/<meta\s+name="theme-color"/g) ?? []).length, 1);
+  assert.match(html, /viewport-fit=cover/);
+  assert.match(html, /scrollbar-gutter:\s*stable/);
+  assert.match(html, /@media\s*\(hover:\s*hover\)\s*and\s*\(pointer:\s*fine\)/);
+  assert.match(html, /prefers-reduced-transparency/);
+  assert.match(html, /--ease-out:\s*cubic-bezier\(0\.23,\s*1,\s*0\.32,\s*1\)/);
+  assert.match(html, /id="mode-overview"/);
+  assert.match(html, /id="quick-jump-dialog"/);
+  assert.match(html, /id="toast-region"/);
 
   // SEO & agent discovery artifacts exist
   assert.ok(fs.existsSync(path.join(docsDir, "robots.txt")));
@@ -109,4 +124,27 @@ test("Single-source docs/engines.js has 100% exact deep-equality parity with Typ
     norm(eng["scanText"]!(vettingNotes, "inline-draft.md")),
     norm(scanText(vettingNotes, "inline-draft.md"))
   );
+});
+
+test("GitHub Actions workflows and composite action enforce SHA pinning, least privilege, and script injection guards", () => {
+  for (const wfRel of [".github/workflows/ci.yml", ".github/workflows/pages.yml"]) {
+    const wf = fs.readFileSync(path.join(REPO_ROOT, wfRel), "utf8");
+    assert.match(wf, /^permissions:\s*\{\s*\}/m, `${wfRel} must set top-level permissions: {}`);
+    assert.match(wf, /persist-credentials:\s*false/, `${wfRel} must set persist-credentials: false`);
+    assert.match(wf, /timeout-minutes:\s*\d+/, `${wfRel} must set timeout-minutes`);
+    const usesMatches = [...wf.matchAll(/uses:\s*([^\s#]+)/g)];
+    assert.ok(usesMatches.length >= 2, `${wfRel} must declare GitHub Actions steps`);
+    for (const m of usesMatches) {
+      assert.match(
+        m[1]!,
+        /^[^@]+@[0-9a-f]{40}$/,
+        `${wfRel} action '${m[1]}' must be pinned to a 40-char commit SHA`
+      );
+    }
+  }
+
+  const actionYml = fs.readFileSync(path.join(REPO_ROOT, "action.yml"), "utf8");
+  assert.match(actionYml, /set -euo pipefail/);
+  const runSection = actionYml.split(/\brun:\s*\|/)[1] ?? "";
+  assert.doesNotMatch(runSection, /\$\{\{/, "action.yml run: script must not interpolate GitHub expressions directly");
 });
