@@ -1,0 +1,80 @@
+# Modern Jury Guidance
+
+> Zero-code-first, 100% offline jury consulting workbench, 50 ASTC/ABA playbooks, 10 privileged work-product templates, 34-rule ethics/privilege/Batson compliance scanner, and 10-ecosystem AI skill suite.
+
+## Core Legal & Ethical Standards
+- ASTC Professional Code & Practice Guidelines
+- ABA Formal Opinion 466 (Passive Internet Vetting — Zero Ex Parte Contact)
+- ABA Formal Opinion 512 (Generative AI Governance & Local PII Scrubbing)
+- ABA Formal Opinion 517 (July 9, 2025 — Non-Discriminatory Strikes & Zero Consultant/AI Scapegoating)
+- California CCP § 231.7 (Objective Observer & Presumptively Invalid Reasons — Expanded to Civil Trials Jan 1, 2026)
+- Washington GR 37 (Objective Observer Standard — Civil & Criminal)
+- FRCP 26(b)(3), FRCP 26(b)(4)(D) & Kovel Doctrine (Work-Product & Privilege Preservation)
+- Arizona Peremptory Abolition (Cause-Only Jury Selection)
+
+## 50 Authoritative Playbooks
+- aba-466-passive-internet-vetting (venire-research-social-media): Enforcing ABA Formal Opinion 466 passive-review boundaries, notification traps, anti-pretexting bans, and juror misconduct reporting duties during online vetting.
+- aba-512-ai-governance-litigation (foundations-ethics-privilege): Operationalizing ABA Formal Opinion 512 for Associate Jury Consultants using Claude, ChatGPT, Copilot, or local AI workflows without leaking juror PII or privilege.
+- aba-517-non-discriminatory-strike-records (jury-selection-batson-compliance): Implementing ABA Formal Opinion 517 (July 9, 2025) ethical obligations, eliminating consultant/AI scapegoating, and building verifiable non-discriminatory strike records.
+- alternate-selection-backstrike-tactics (jury-selection-batson-compliance): Managing alternate juror selection pools, multi-week trial attrition math, backstrike rules, and endgame pass discipline without surrendering key seats.
+- associate-consultant-workflow (associate-consultant-workflow): End-to-end daily operational playbook for Associate Jury Consultants across case intake, research, voir dire prep, courtroom selection, and post-trial wrap-up.
+- astc-professional-standards-code (foundations-ethics-privilege): Applying the American Society of Trial Consultants (ASTC) Professional Code and Practice Guidelines across research, voir dire, witness prep, and post-trial debriefs.
+- batson-jeb-ccp-231-7-gr-37-compliance (jury-selection-batson-compliance): Complying with Batson v. Kentucky, J.E.B. v. Alabama, California CCP § 231.7 (expanded to civil trials Jan 1, 2026), and Washington GR 37 objective-observer strike rules.
+- case-intake-conflict-checks-ndas (associate-consultant-workflow): Executing rigorous conflict checks, Kovel engagement verification, blinded vendor NDAs, and secure matter setup at litigation intake.
+- case-themes-storytelling-graphics (case-themes-storytelling-graphics): Building empirically tested trial themes, plain-English case narratives, and persuasive courtroom demonstratives grounded in juror cognitive psychology.
+- cause-challenge-rehabilitation-loops (sjq-voir-dire-design): Securing durable, record-anchored cause challenges before rehabilitation attempts—especially vital in federal court and cause-only jurisdictions like Arizona.
+- census-weighting-sampling-margins (venue-community-surveys): Applying U.S. Census ACS adult-citizen benchmarks, raking weights, Kish design effects, and accurate margin-of-error reporting for venue surveys and research audits.
+- change-of-venue-empirical-standards (venue-community-surveys): Evidentiary and methodological standards for empirical change-of-venue surveys, comparison-venue controls, and courtroom admissibility durability.
+- corporate-30b6-and-expert-witness-prep (witness-preparation-testimony): Preparing FRCP 30(b)(6) corporate designees and testifying experts for clear jury communication while strictly enforcing FRCP 26(a)(2) discovery firewalls.
+- crosstab-regression-small-n-rigor (quantitative-qualitative-analysis): Conducting rigorous chi-square cross-tabs, Cramér's V effect-size screening, and regression diagnostics on small-N mock-trial datasets without statistical overclaiming.
+- damages-modeling-anchoring-outliers (quantitative-qualitative-analysis): Analyzing mock-trial damages distributions with medians, IQRs, 10%-trimmed means, outlier diagnostics, and psychological anchor testing to avoid distorted valuation.
+- demonstratives-timelines-visual-persuasion (case-themes-storytelling-graphics): Designing clear, high-contrast courtroom timelines, exhibit callouts, comparison matrices, and visual aids tested for 20-foot jury-box readability.
+- deposition-vs-trial-witness-coaching (witness-preparation-testimony): Calibrating ethical witness communication coaching cleanly between defensive videotaped depositions and jury-facing trial direct and cross-examination.
+- federal-vs-state-time-limited-voir-dire (sjq-voir-dire-design): Adapting SJQ proposals, oral questioning priorities, and strike strategy cleanly across judge-led federal voir dire, time-capped state courts, and Arizona cause-only trials.
+- foundations-ethics-privilege (foundations-ethics-privilege): Core ethical pillars, privilege architecture, and professional scope governing every Associate Jury Consultant engagement from intake to verdict.
+- in-court-juror-observation-notes (trial-monitoring-post-trial): Capturing objective, timestamped, seat-level in-court juror engagement and comprehension observations without speculative mind-reading or courtroom disruption.
+- juror-decision-models-cognitive-biases (case-themes-storytelling-graphics): Applying Pennington & Hastie's Story Model, hindsight bias, confirmation bias, anchoring, and defensive attribution ethically to diagnose juror reactions.
+- jury-selection-batson-compliance (jury-selection-batson-compliance): End-to-end live courtroom jury selection execution integrating strike-grid math, Next-In-Box modeling, and Batson / CCP § 231.7 / GR 37 / ABA 517 safeguards.
+- live-moderation-deliberation-capture (mock-trials-focus-groups): Running neutral mock-trial moderation, preserving unguided deliberations, capturing clean audio/video transcripts, and logging verbatim themes in real time.
+- live-strike-grid-next-in-box-math (jury-selection-batson-compliance): Mastering real-time courtroom strike grids, Next-In-Box replacement math, struck-jury vs. strike-and-replace sequencing, and endgame strike conservation.
+- local-court-rules-standing-orders (venire-research-social-media): Auditing federal district rules, state trial statutes, and judge-specific standing orders governing juror internet research, electronics, SJQ retention, and post-trial contact.
+- midtrial-theme-and-closing-pivots (trial-monitoring-post-trial): Turning daily trial observations, shadow-jury debriefs, and evidentiary rulings into surgical redirect clarifications, closing pivots, and verdict-form walkthroughs.
+- mock-trials-focus-groups (mock-trials-focus-groups): End-to-end design, execution, and diagnostic synthesis of jury focus groups and multi-panel mock trials under ASTC methodological and privilege standards.
+- opening-closing-narrative-testing (case-themes-storytelling-graphics): Empirically testing opening statement structure, primacy/recency hooks, proactive vulnerability inoculation, and closing verdict-form walkthroughs.
+- oral-voir-dire-open-ended-questioning (sjq-voir-dire-design): Designing open-ended, permission-giving oral voir dire outlines that achieve an 80/20 juror-to-counsel talk ratio and uncover real bias candidly.
+- post-trial-juror-interviews-ethics (trial-monitoring-post-trial): Conducting lawful, respectful, court-rule-compliant post-verdict juror interviews, preserving FRE 606(b) boundaries, and completing secure post-trial PII destruction.
+- pretrial-publicity-media-content-analysis (venue-community-surveys): Systematic quantitative and qualitative media content analysis of local news, broadcast, and public social-media coverage to assess pretrial publicity impact.
+- public-records-social-triage-workflow (venire-research-social-media): High-speed seat-priority triage, 3-identifier disambiguation, objective note-taking, and post-trial destruction workflows when venire lists drop right before voir dire.
+- quantitative-qualitative-analysis (quantitative-qualitative-analysis): Integrating quantitative mock-trial statistics with qualitative deliberation transcript coding into accurate, plain-English diagnostic briefs for trial teams.
+- remote-vs-inperson-jury-research (mock-trials-focus-groups): Choosing between remote video and in-person facility jury research, mitigating online security risks, preventing AI/screen-recording leaks, and preserving data quality.
+- research-design-stimulus-balance (mock-trials-focus-groups): Designing balanced, blinded mock-trial presentations, video witness clips, demonstratives, and neutral jury instructions that prevent confirmation bias.
+- shadow-jury-design-daily-debriefs (trial-monitoring-post-trial): Designing blinded, ethically isolated shadow juries with strict non-contact rules, daily lean tracking, and high-signal evening counsel debriefs.
+- sjq-voir-dire-design (sjq-voir-dire-design): Integrated design of Supplemental Juror Questionnaires (SJQs), open-ended oral voir dire outlines, and cause-challenge sequencing tailored to trial court rules.
+- supplemental-juror-questionnaire-craft (sjq-voir-dire-design): Crafting balanced, readable, court-approvable Supplemental Juror Questionnaires (SJQs) that maximize candid disclosures while preventing judicial redlines.
+- supporting-lead-consultants-trial-teams (associate-consultant-workflow): Best practices for Associate Jury Consultants managing upward communication, executive synthesis, courtroom signaling, and calm execution under trial-team pressure.
+- survey-design-scale-psychometrics (quantitative-qualitative-analysis): Crafting reliable, unbiased mock-trial questionnaires, Likert attitude scales, and verdict ballots with sound psychometric hygiene and zero leading items.
+- thematic-coding-deliberation-transcripts (quantitative-qualitative-analysis): Structured qualitative coding of mock-trial and focus-group transcripts with verbatim quote anchoring, foreperson tracking, inter-coder checks, and ABA 512 hygiene.
+- trial-monitoring-post-trial (trial-monitoring-post-trial): End-to-end trial monitoring operations covering shadow juries, objective courtroom observation, midtrial theme/closing pivots, and ethical post-trial juror interviews.
+- trial-war-room-logistics-checklists (associate-consultant-workflow): Operational checklists for offline courthouse readiness, war-room binder prep, local-only devices, and zero-Wi-Fi contingency protocols during jury selection and trial.
+- upl-and-consulting-scope-boundary (foundations-ethics-privilege): Preventing Unauthorized Practice of Law (UPL) and maintaining clear, ethical boundaries between behavioral jury consulting and licensed legal representation.
+- venire-research-social-media (venire-research-social-media): End-to-end passive public-record and social-media vetting workflow for prospective jurors under ABA Formal Opinion 466, local standing orders, and identity-verification rigor.
+- venue-community-surveys (venue-community-surveys): Designing probability-sampled venue and community attitude surveys (`N >= 300`) to measure baseline sentiment, pretrial publicity, and comparative venue risk.
+- venue-matched-recruitment-screeners (mock-trials-focus-groups): Building blinded, census-matched recruitment screeners with decoy conflicts, over-recruit buffers, and strict statutory eligibility checks for jury research.
+- video-feedback-nonverbal-credibility (witness-preparation-testimony): Using short, structured video playback drills to improve witness listening, pacing, vocal clarity, posture, and courtroom credibility without inducing self-consciousness.
+- witness-preparation-testimony (witness-preparation-testimony): Ethical, ASTC-compliant witness communication preparation for fact, 30(b)(6), and expert witnesses—building calm clarity without scripting or altering truthful testimony.
+- work-product-kovel-privilege-preservation (foundations-ethics-privilege): Protecting jury research, mock-trial videos, and consulting memos under FRCP 26(b)(3), FRCP 26(b)(4)(D), and the Kovel doctrine without accidental waiver.
+
+## 10 Pre-Stamped Work-Product Templates
+- deliberation-coding-sheet: Mock Trial Deliberation Thematic Coding Sheet
+- juror-profile-executive-memo: Juror Profile & Voir Dire Strategy Executive Memorandum
+- mock-trial-recruit-spec: Mock Trial & Focus Group Recruitment Specification
+- oral-voir-dire-outline: Oral Voir Dire Questioning & Cause-Challenge Outline
+- post-trial-interview-guide: Post-Trial Juror Interview Guide & Ethics Protocol
+- shadow-jury-daily-debrief: Shadow Jury Daily Trial Debrief
+- sjq-draft-template: Supplemental Juror Questionnaire (SJQ) Draft
+- theme-and-damages-report: Mock Trial Theme, Liability & Damages Diagnostic Report
+- venire-vetting-protocol: Passive Venire Research & Social Media Vetting Protocol
+- witness-prep-assessment: Witness Communication Assessment & Preparation Plan
+
+## Offline Data Endpoint
+- https://smithdak.github.io/modern-jury-guidance/data.json

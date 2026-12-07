@@ -1,0 +1,17 @@
+{
+  "name": "modern-jury-guidance",
+  "version": "1.0.0",
+  "description": "Zero-code-first jury consulting guidance, 34-rule ethics/privilege/Batson compliance scanner, offline courthouse & mock-trial workbench, task-automation CLI, and 10-ecosystem AI skill suite.",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Modern Jury Guidance Contributors"
+  },
+  "skills": [
+    "./skills/modern-jury-guidance",
+    "./skills/jury-mock-trials-and-research",
+    "./skills/jury-sjq-and-voir-dire-strategy",
+    "./skills/jury-selection-batson-and-vetting",
+    "./skills/jury-witness-prep-and-themes",
+    "./skills/jury-ethics-privilege-and-trial-ops"
+  ]
+}

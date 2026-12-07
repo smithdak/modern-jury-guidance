@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastVerified": "2026-04-01",
+  "title": "Mock Trial & Jury Research Statistical Rigor Thresholds",
+  "smallNThresholds": {
+    "qualitativeOnlyMax": 23,
+    "smallNCautionMax": 39,
+    "moderateResearchMin": 40,
+    "venueSurveyMinRecommended": 300,
+    "minimumExpectedCellCount": 5,
+    "bannerSmallN": "SMALL-N STATISTICAL CAUTION: Sample size is under 40 mock jurors. Treat percentages and subgroup splits as directional diagnostic hypotheses—never as statistically generalizable venue survey margins of error."
+  },
+  "damagesOutlierPolicy": {
+    "trimmedMeanProportion": 0.1,
+    "iqrMultiplier": 1.5,
+    "extremeIqrMultiplier": 3.0,
+    "mandatoryReportedMetrics": [
+      "Mean (Average)",
+      "Median (50th Percentile)",
+      "Interquartile Range (IQR: 25th to 75th Percentile)",
+      "10%-Trimmed Mean (drops extreme top/bottom 10% anchors)"
+    ],
+    "meanMedianSkewWarningRatio": 1.35,
+    "guidance": "Never report an arithmetic mean damages number alone. One extreme mock-juror outlier anchor can inflate a small-panel average by 2x-5x and mislead settlement valuation."
+  },
+  "effectSizePlainEnglish": {
+    "cramersV": [
+      {
+        "max": 0.1,
+        "label": "Negligible",
+        "plainEnglish": "Virtually no practical difference between groups; do not prioritize for voir dire."
+      },
+      {
+        "max": 0.25,
+        "label": "Weak / Directional",
+        "plainEnglish": "Slight directional pattern; validate against deliberation quotes before relying on it."
+      },
+      {
+        "max": 0.45,
+        "label": "Moderate",
+        "plainEnglish": "Meaningful diagnostic signal; probe carefully during SJQ and oral voir dire."
+      },
+      {
+        "max": 1.0,
+        "label": "Strong",
+        "plainEnglish": "High-salience attitudinal driver; prioritize in cause-challenge and theme testing."
+      }
+    ]
+  },
+  "deliberationValidationChecklist": [
+    "Verify verdict distribution across separate mock juries (e.g., 3 panels of 12) rather than pooling alone.",
+    "Check whether pre-deliberation leaning shifted dramatically after group discussion (leader/anchoring effect).",
+    "Compare mock-panel demographics against U.S. Census / county jury-eligible benchmarks."
+  ]
+}

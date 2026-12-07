@@ -1,0 +1,23 @@
+{
+  "telemetry": false,
+  "jurisdiction": "multi-state-federal",
+  "practiceArea": "general-civil-and-criminal-trial-consulting",
+  "strictBatsonRegimes": [
+    "federal-batson-jeb",
+    "ca-ccp-231-7-civil-and-criminal",
+    "wa-gr-37",
+    "aba-517"
+  ],
+  "scan": {
+    "ignorePaths": [
+      ".git",
+      "node_modules",
+      "skills",
+      "docs",
+      "examples/sample-mock-and-voir-dire",
+      "tests",
+      "evals",
+      "src/scanner"
+    ]
+  }
+}

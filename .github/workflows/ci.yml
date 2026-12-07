@@ -1,0 +1,51 @@
+name: CI — Build, Validate, Eval Calibration, Tests & Ethics Self-Scan
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+  security-events: write
+
+jobs:
+  verify:
+    name: Verify on Node ${{ matrix.node-version }} (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        node-version: ["22", "24"]
+    env:
+      DISABLE_TELEMETRY: "1"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: Run full preflight (build, validate, 14-task eval calibration, node:test)
+        run: npm run preflight
+
+      - name: Build offline docs workbench & verify parity
+        run: npm run build:docs && npm run validate
+
+      - name: Run self-repo 34-rule ethics & neutrality scan (must score 100/100 A+)
+        run: node skills/modern-jury-guidance/modern-jury.mjs ethics-scan . --fail-on-findings
+
+      - name: Generate SARIF 2.1.0 artifact on Ubuntu Node 22
+        if: matrix.os == 'ubuntu-latest' && matrix.node-version == '22'
+        run: node skills/modern-jury-guidance/modern-jury.mjs ethics-scan . --format sarif --out mjg-self-scan.sarif
+
+      - name: Upload SARIF report to GitHub Code Scanning
+        if: matrix.os == 'ubuntu-latest' && matrix.node-version == '22'
+        uses: github/codeql-action/upload-sarif@v3
+        continue-on-error: true
+        with:
+          sarif_file: mjg-self-scan.sarif

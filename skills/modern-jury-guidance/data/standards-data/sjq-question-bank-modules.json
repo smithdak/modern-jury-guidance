@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastVerified": "2026-04-01",
+  "title": "Vetted Neutral Supplemental Juror Questionnaire (SJQ) Question Bank Modules",
+  "designPrinciples": [
+    "Ask one clear question per item (zero double-barreled prompts).",
+    "Use balanced neutral wording (never lead the juror toward a socially desirable answer).",
+    "Include an open-ended 'Please briefly explain' follow-up on high-salience attitudinal items.",
+    "Respect juror privacy: avoid intrusive medical, political-party, or religious questions unless strictly case-relevant and approved by the court."
+  ],
+  "modules": [
+    {
+      "id": "commercial-ip",
+      "caseType": "Commercial, Contract & Intellectual Property",
+      "recommendedMinutes": 10,
+      "questions": [
+        {
+          "code": "CIP-01",
+          "theme": "Business Dispute Experience",
+          "text": "Have you, or anyone close to you, ever been involved in a dispute over a business contract, partnership, or license agreement? (Yes / No) If yes, please briefly describe the situation and how you felt about the outcome."
+        },
+        {
+          "code": "CIP-02",
+          "theme": "Corporate Size Neutrality",
+          "text": "In a dispute between a large company and a smaller company, which statement is closest to your view: (a) Large companies usually have unfair advantages; (b) Both sides deserve an equal look at the written agreements and facts; (c) Smaller companies often blame larger partners when business plans fail; (d) Unsure. Please briefly explain."
+        },
+        {
+          "code": "CIP-03",
+          "theme": "Patents & Innovation",
+          "text": "Have you ever applied for a patent, trademark, or copyright, or worked in research and development? (Yes / No) If yes, please briefly describe your experience."
+        },
+        {
+          "code": "CIP-04",
+          "theme": "Financial Damages Threshold",
+          "text": "Would you have any personal hesitation awarding—or declining to award—damages in the millions of dollars if the evidence and the judge's instructions supported that decision? (Yes / No / Unsure) Please explain."
+        }
+      ]
+    },
+    {
+      "id": "personal-injury-med-mal",
+      "caseType": "Personal Injury & Medical Malpractice",
+      "recommendedMinutes": 12,
+      "questions": [
+        {
+          "code": "PI-01",
+          "theme": "Personal Injury & Claims Experience",
+          "text": "Have you, or anyone close to you, ever suffered a serious physical injury that required ongoing medical care or kept someone out of work for more than 30 days? (Yes / No) If yes, please briefly share what happened."
+        },
+        {
+          "code": "PI-02",
+          "theme": "Healthcare & Clinical Trust",
+          "text": "Have you or a close family member ever worked in healthcare, hospital administration, or medical insurance? (Yes / No) If yes, what was the role?"
+        },
+        {
+          "code": "PI-03",
+          "theme": "Non-Economic Damages Comfort",
+          "text": "People hold different views about awarding money for pain, suffering, or loss of enjoyment of life when the evidence supports it. Which best describes your view: (a) Money cannot measure pain and I would struggle to award it; (b) It is difficult, but I could decide based on the evidence and instructions; (c) Compensation for pain and suffering is an important part of making someone whole; (d) Unsure."
+        },
+        {
+          "code": "PI-04",
+          "theme": "Lawsuit Attitudes",
+          "text": "Have you ever seen advertisements, news stories, or social-media discussions about civil lawsuits or jury verdicts that left a strong impression on you? (Yes / No) If yes, what stood out to you?"
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "caseType": "Employment, Discrimination & Retaliation",
+      "recommendedMinutes": 10,
+      "questions": [
+        {
+          "code": "EMP-01",
+          "theme": "Supervisory & HR Experience",
+          "text": "Have you ever held responsibilities for hiring, evaluating, disciplining, or terminating employees, or worked in human resources? (Yes / No) If yes, briefly describe your role."
+        },
+        {
+          "code": "EMP-02",
+          "theme": "Workplace Fairness Experience",
+          "text": "Have you, or someone close to you, ever felt treated unfairly at work, wrongfully terminated, or retaliated against after raising a concern? (Yes / No) If yes, please briefly explain without naming private third parties if you prefer."
+        },
+        {
+          "code": "EMP-03",
+          "theme": "HR Investigation Trust",
+          "text": "In general, when an employee brings a complaint to a company's human resources department, do you believe HR usually: (a) Protects the company first; (b) Conducts a fair and balanced review; (c) Depends entirely on the company and people involved; (d) Unsure."
+        }
+      ]
+    },
+    {
+      "id": "product-liability",
+      "caseType": "Product Liability & Consumer Safety",
+      "recommendedMinutes": 11,
+      "questions": [
+        {
+          "code": "PL-01",
+          "theme": "Product Recall & Safety Experience",
+          "text": "Have you or a family member ever been injured by a consumer product, vehicle component, medication, or industrial equipment? (Yes / No) If yes, please briefly describe."
+        },
+        {
+          "code": "PL-02",
+          "theme": "Regulatory Approval Weight",
+          "text": "When a government agency such as the FDA, NHTSA, or CPSC approves or regulates a product, how much confidence does that give you that the product is safe? (Very high / Moderate / Limited / Very little / Unsure) Please explain briefly."
+        },
+        {
+          "code": "PL-03",
+          "theme": "Personal Responsibility vs Manufacturer Duty",
+          "text": "When someone is hurt while using a product, which statement is closest to your starting perspective: (a) Manufacturers bear primary responsibility for designing out foreseeable risks; (b) Users bear primary responsibility for reading warnings and using products carefully; (c) Both manufacturers and users share responsibility depending on the facts; (d) Unsure."
+        }
+      ]
+    },
+    {
+      "id": "white-collar-criminal",
+      "caseType": "White-Collar & Criminal Defense / Prosecution",
+      "recommendedMinutes": 12,
+      "questions": [
+        {
+          "code": "WC-01",
+          "theme": "Presumption of Innocence Commitment",
+          "text": "Some people feel that if the government brings formal criminal charges after a long investigation, the person accused probably did something wrong. How closely does that reflect your honest reaction? (Strongly agree / Somewhat agree / Somewhat disagree / Strongly disagree) Please briefly explain."
+        },
+        {
+          "code": "WC-02",
+          "theme": "Right Not to Testify",
+          "text": "Under the Constitution, a defendant in a criminal case has no obligation to testify. If a defendant chose not to take the witness stand, would you wonder what they were hiding or hold it against them? (Yes / Possibly / No) Please explain honestly."
+        },
+        {
+          "code": "WC-03",
+          "theme": "Accounting, Finance & Compliance Background",
+          "text": "Have you ever worked in accounting, auditing, corporate compliance, banking, securities, or regulatory enforcement? (Yes / No) If yes, please describe your experience."
+        },
+        {
+          "code": "WC-04",
+          "theme": "Cooperating Witness Evaluation",
+          "text": "What are your thoughts about a witness who testifies for the prosecution after entering a plea agreement or receiving reduced sentencing exposure in exchange for testimony?"
+        }
+      ]
+    }
+  ]
+}

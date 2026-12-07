@@ -1,0 +1,87 @@
+{
+  "name": "modern-jury-guidance",
+  "version": "1.0.0",
+  "description": "Zero-code-first jury consulting guidance, 34-rule ethics/privilege/Batson compliance scanner, offline courthouse & mock-trial workbench, task-automation CLI, and 10-ecosystem AI skill suite.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "keywords": [
+    "jury-consulting",
+    "trial-consulting",
+    "voir-dire",
+    "mock-trial",
+    "batson",
+    "ccp-231-7",
+    "gr-37",
+    "aba-466",
+    "aba-512",
+    "aba-517",
+    "astc",
+    "legal-ethics",
+    "litigation-support",
+    "offline-workbench",
+    "ai-skills"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "modern-jury": "./skills/modern-jury-guidance/modern-jury.mjs",
+    "mjg": "./skills/modern-jury-guidance/modern-jury.mjs"
+  },
+  "files": [
+    "skills/",
+    "guides/",
+    "standards-data/",
+    "templates/",
+    "docs/",
+    "LICENSE",
+    "README.md",
+    "GETTING_STARTED_NO_CODE.md"
+  ],
+  "scripts": {
+    "build": "node src/build/build-dist.ts",
+    "build:docs": "node src/build/build-docs.ts",
+    "validate": "node src/build/validate-repo.ts",
+    "eval:calibrate": "node evals/calibrate.ts",
+    "test": "node --test tests/rag.test.ts tests/scanner.test.ts tests/engines.test.ts tests/cli.test.ts tests/repo-and-docs.test.ts",
+    "preflight": "npm run build && npm run validate && npm run eval:calibrate -- --check && npm test",
+    "scan:self": "node skills/modern-jury-guidance/modern-jury.mjs ethics-scan . --fail-on-findings"
+  },
+  "contributes": {
+    "chatSkills": [
+      {
+        "path": "./skills/modern-jury-guidance/SKILL.md"
+      },
+      {
+        "path": "./skills/jury-mock-trials-and-research/SKILL.md"
+      },
+      {
+        "path": "./skills/jury-sjq-and-voir-dire-strategy/SKILL.md"
+      },
+      {
+        "path": "./skills/jury-selection-batson-and-vetting/SKILL.md"
+      },
+      {
+        "path": "./skills/jury-witness-prep-and-themes/SKILL.md"
+      },
+      {
+        "path": "./skills/jury-ethics-privilege-and-trial-ops/SKILL.md"
+      }
+    ]
+  },
+  "pi": {
+    "skills": [
+      "./skills/modern-jury-guidance",
+      "./skills/jury-mock-trials-and-research",
+      "./skills/jury-sjq-and-voir-dire-strategy",
+      "./skills/jury-selection-batson-and-vetting",
+      "./skills/jury-witness-prep-and-themes",
+      "./skills/jury-ethics-privilege-and-trial-ops"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/smithdak/modern-jury-guidance.git"
+  },
+  "homepage": "https://smithdak.github.io/modern-jury-guidance/"
+}

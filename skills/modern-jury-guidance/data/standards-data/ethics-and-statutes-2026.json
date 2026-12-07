@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastVerified": "2026-04-01",
+  "title": "Jury Consulting Ethics, Privilege & Jury Selection Legal Authorities (2026)",
+  "disclaimer": "Informational reference for jury consultants working under counsel supervision. Not legal advice; verify current local rules, standing orders, and state statutes in each venue.",
+  "authorities": [
+    {
+      "id": "astc-code",
+      "shortName": "ASTC Professional Code & Practice Guidelines",
+      "jurisdiction": "National (Professional Standard)",
+      "effectiveDate": "Ongoing (Amended)",
+      "category": "professional-standards",
+      "summary": "The American Society of Trial Consultants (ASTC) Professional Code establishes competency, confidentiality, methodological transparency, witness preparation ethics, and post-trial juror contact rules across core trial consulting practice areas.",
+      "practiceAreas": [
+        "Small Group Research (Focus Groups & Mock Trials)",
+        "Venue & Community Attitude Surveys",
+        "Jury Selection & Supplemental Juror Questionnaires",
+        "Witness Preparation (Communication Coaching, Never Scripting)",
+        "Trial Monitoring, Shadow Juries & Post-Trial Juror Interviews"
+      ],
+      "keyConsultantObligations": [
+        "Protect confidentiality of retaining counsel, research participants, and work product.",
+        "Represent research sample limitations honestly—never present small-N mock trial findings as statistically generalizable venue polls.",
+        "Never coerce, script, or fabricate witness testimony; focus strictly on truthful clarity, listening, and courtroom readiness.",
+        "Observe all court orders governing contact with mock jurors, shadow jurors, prospective venire members, and discharged trial jurors."
+      ],
+      "guideRefs": [
+        "astc-professional-standards-code",
+        "foundations-ethics-privilege"
+      ]
+    },
+    {
+      "id": "aba-formal-opinion-466",
+      "shortName": "ABA Formal Opinion 466 (Internet & Social Media Review of Jurors)",
+      "jurisdiction": "ABA Model Rules (Model Rule 3.5)",
+      "effectiveDate": "2014-04-24",
+      "category": "venire-vetting",
+      "summary": "Distinguishes permissible passive review of publicly accessible juror internet profiles from impermissible ex parte communication via access requests, friend requests, or direct messages.",
+      "keyConsultantObligations": [
+        "Passive review of truly public profiles is permitted unless barred by local court rule or judicial standing order.",
+        "NEVER send a LinkedIn connection request, Facebook friend request, Instagram/X follow request to a private account, or direct message to a prospective or sitting juror.",
+        "Verify whether platform features (e.g., LinkedIn profile view notifications) are treated as impermissible communication by local ethics authorities (such as NYC Bar Opinion 2012-2) and disable viewer tracking or use counsel-approved protocols.",
+        "Never use pretexting, alias accounts, or third-party proxies to bypass juror privacy settings.",
+        "Report evidence of juror misconduct discovered online to retaining counsel for prompt evaluation of disclosure duties to the tribunal."
+      ],
+      "guideRefs": [
+        "aba-466-passive-internet-vetting",
+        "local-court-rules-standing-orders"
+      ]
+    },
+    {
+      "id": "aba-formal-opinion-512",
+      "shortName": "ABA Formal Opinion 512 (Generative Artificial Intelligence Tools)",
+      "jurisdiction": "ABA Model Rules (Rules 1.1, 1.4, 1.6, 5.1, 5.3)",
+      "effectiveDate": "2024-07-29",
+      "category": "ai-governance",
+      "summary": "Applies duties of technological competence, client confidentiality (Model Rule 1.6), supervision of nonlawyer assistants (Model Rule 5.3), and candor to generative AI use in legal representation.",
+      "keyConsultantObligations": [
+        "Never paste unredacted juror PII, case captions, docket numbers, or confidential client facts into public or non-enterprise LLM services that retain or train on prompts.",
+        "Scrub all text offline before AI ingestion and verify zero-data-retention enterprise terms with retaining counsel.",
+        "Independently verify all AI-assisted coding, summaries, and statutory references—AI outputs must never enter a courtroom binder unchecked.",
+        "Maintain human-in-the-loop supervisory review by the Lead Consultant and retaining counsel over all AI-assisted deliverables."
+      ],
+      "guideRefs": [
+        "aba-512-ai-governance-litigation",
+        "work-product-kovel-privilege-preservation"
+      ]
+    },
+    {
+      "id": "aba-formal-opinion-517",
+      "shortName": "ABA Formal Opinion 517 (Discrimination in Jury Selection)",
+      "jurisdiction": "ABA Model Rules (Rule 8.4(g))",
+      "effectiveDate": "2025-07-09",
+      "category": "batson-compliance",
+      "summary": "Clarifies that exercising peremptory strikes based on protected characteristics violates Model Rule 8.4(g) even without an opposing Batson objection, and explicitly rejects blaming a jury consultant or AI model as an excuse.",
+      "keyConsultantObligations": [
+        "Never recommend, score, or rank venire members using race, ethnicity, gender, sexual orientation, religion, national origin, or protected-class proxies.",
+        "Document specific, verifiable, case-related verbal statements or questionnaire responses for every recommended strike.",
+        "Counsel cannot shield a discriminatory strike by stating 'our jury consultant recommended it' or 'our AI tool flagged this juror'—both counsel and consultants must maintain verifiable non-discriminatory records.",
+        "Proactively warn retaining counsel if a proposed strike lacks concrete record support or risks violating Batson, J.E.B., CCP § 231.7, GR 37, or Rule 8.4(g)."
+      ],
+      "guideRefs": [
+        "aba-517-non-discriminatory-strike-records",
+        "batson-jeb-ccp-231-7-gr-37-compliance"
+      ]
+    },
+    {
+      "id": "frcp-26-and-kovel",
+      "shortName": "FRCP 26(b)(3), FRCP 26(b)(4)(D) & Kovel Doctrine",
+      "jurisdiction": "Federal Courts & Parallel State Rules",
+      "effectiveDate": "Ongoing",
+      "category": "privilege-work-product",
+      "summary": "Protects trial preparation materials (FRCP 26(b)(3)) and facts/opinions held by non-testifying consulting experts (FRCP 26(b)(4)(D)), alongside attorney-client privilege extensions under United States v. Kovel when retained by counsel to assist in rendering legal advice.",
+      "keyConsultantObligations": [
+        "Execute retention agreements directly with outside or inside legal counsel—never directly with a non-lawyer corporate executive or insurer without counsel engagement structure.",
+        "Stamp all deliverables 'PRIVILEGED & CONFIDENTIAL — ATTORNEY WORK PRODUCT' and restrict distribution strictly to the trial team.",
+        "Never commingle non-testifying jury consulting files, mock-trial results, or deliberation videos with materials provided to testifying experts (FRCP 26(a)(2)), which can trigger discovery waiver.",
+        "Route invoices, research reports, and recruitment contracts through counsel's privilege protocol."
+      ],
+      "guideRefs": [
+        "work-product-kovel-privilege-preservation",
+        "case-intake-conflict-checks-ndas"
+      ]
+    },
+    {
+      "id": "batson-and-jeb",
+      "shortName": "Batson v. Kentucky (1986) & J.E.B. v. Alabama (1994)",
+      "jurisdiction": "U.S. Constitution (Equal Protection — All Courts)",
+      "effectiveDate": "1986 / 1994",
+      "category": "batson-compliance",
+      "summary": "Prohibits purposeful discrimination in peremptory strikes based on race (Batson) and gender (J.E.B.) in both criminal and civil trials (Edmonson v. Leesville Concrete Co., 1991).",
+      "keyConsultantObligations": [
+        "Apply consistent, race- and gender-neutral questioning across all venire members; disparate questioning is powerful evidence of pretext.",
+        "Ensure comparative juror analysis holds up: never recommend striking a juror for an answer that a similarly situated seated juror also gave without objection.",
+        "Track exact seat numbers, verbatim quotes, and SJQ item numbers for every strike recommendation."
+      ],
+      "guideRefs": [
+        "batson-jeb-ccp-231-7-gr-37-compliance",
+        "live-strike-grid-next-in-box-math"
+      ]
+    },
+    {
+      "id": "california-ccp-231-7",
+      "shortName": "California CCP § 231.7 (Expanded to Civil Trials Jan 1, 2026)",
+      "jurisdiction": "California State Courts (Criminal since 2022; Civil effective Jan 1, 2026)",
+      "effectiveDate": "2026-01-01",
+      "category": "batson-compliance",
+      "summary": "Eliminates the purposeful-discrimination requirement in favor of an 'objective observer' standard aware of implicit, institutional, and unconscious bias; designates specific presumptively invalid strike rationales and imposes corroboration requirements on demeanor/behavior strikes.",
+      "keyConsultantObligations": [
+        "Treat CCP § 231.7 as mandatory in BOTH California criminal AND civil trials starting January 1, 2026.",
+        "Never rely on any presumptively invalid rationale (e.g., distrust of law enforcement, neighborhood residence, prior negative contact with police, English fluency, employment status, dress/attire, or uncorroborated demeanor).",
+        "If relying on juror demeanor or inattentiveness, counsel must obtain contemporaneous on-the-record confirmation from the judge or opposing counsel AND show the behavior actually impacts ability to serve fairly.",
+        "Audit all proposed peremptory strike notes before counsel rises using the presumptively invalid taxonomy."
+      ],
+      "guideRefs": [
+        "batson-jeb-ccp-231-7-gr-37-compliance",
+        "aba-517-non-discriminatory-strike-records"
+      ]
+    },
+    {
+      "id": "washington-gr-37",
+      "shortName": "Washington General Rule 37 (GR 37)",
+      "jurisdiction": "Washington State Courts (Civil & Criminal)",
+      "effectiveDate": "2018-04-24",
+      "category": "batson-compliance",
+      "summary": "Pioneering court rule replacing Batson's purposeful-intent standard with whether an objective observer could view race or ethnicity as a factor in a peremptory challenge, listing historically discriminatory reasons as presumptively invalid.",
+      "keyConsultantObligations": [
+        "Apply objective-observer scrutiny in both civil and criminal trials in Washington and jurisdictions modeling GR 37.",
+        "Eliminate demeanor-based strike recommendations ('sleeping', 'avoided eye contact', 'hostile body language') unless timely corroborated on the record.",
+        "Anchor every strike profile to concrete, case-specific substantive bias admissions or inability to follow the court's instructions."
+      ],
+      "guideRefs": [
+        "batson-jeb-ccp-231-7-gr-37-compliance",
+        "oral-voir-dire-open-ended-questioning"
+      ]
+    },
+    {
+      "id": "arizona-peremptory-abolition",
+      "shortName": "Arizona Abolition of Peremptory Challenges (Ariz. R. Civ. P. 47 / Crim. P. 18.4)",
+      "jurisdiction": "Arizona State Courts",
+      "effectiveDate": "2022-01-01",
+      "category": "cause-challenges",
+      "summary": "Arizona eliminated peremptory challenges in civil and criminal jury trials, shifting 100% of jury selection strategy to expanded SJQs, robust open-ended oral voir dire, and disciplined cause-challenge records.",
+      "keyConsultantObligations": [
+        "Set peremptory strike counters to 0 in live voir dire strike grids for Arizona state court trials.",
+        "Prioritize locking in unambiguous cause-challenge admissions before opposing counsel or the court attempts rehabilitation.",
+        "Design SJQs to surface disqualifying attitudes and case-specific bias early to support stipulated or contested strikes for cause."
+      ],
+      "guideRefs": [
+        "cause-challenge-rehabilitation-loops",
+        "federal-vs-state-time-limited-voir-dire"
+      ]
+    }
+  ]
+}

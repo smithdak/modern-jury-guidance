@@ -1,0 +1,234 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastVerified": "2026-04-01",
+  "title": "Presumptively Invalid Strike Rationales & Demeanor Safeguards (CA CCP § 231.7 & WA GR 37)",
+  "effectiveNote": "California CCP § 231.7 applies to both criminal trials (since 2022) and civil trials (effective January 1, 2026). Washington GR 37 applies to all civil and criminal trials. Consultants should apply these safeguards nationwide as a high-water-mark best practice under ABA Formal Opinion 517.",
+  "presumptivelyInvalidReasons": [
+    {
+      "id": "distrust-law-enforcement-or-courts",
+      "statuteCitation": "CA CCP § 231.7(e)(1); WA GR 37(h)(i)",
+      "label": "Distrust of or negative experience with law enforcement or the legal system",
+      "riskLevel": "presumptively-invalid",
+      "keywords": [
+        "distrust of police",
+        "distrusts police",
+        "distrust of law enforcement",
+        "skeptical of police",
+        "negative experience with police",
+        "bad experience with cops",
+        "distrust of the legal system",
+        "distrust of courts",
+        "thinks system is unfair",
+        "skeptical of courts"
+      ],
+      "guidance": "Cannot be used as a peremptory strike rationale absent clear and convincing evidence that the stated reason is unrelated to protected-group membership and directly bears on the juror's inability to evaluate specific evidence fairly."
+    },
+    {
+      "id": "belief-law-enforcement-bias",
+      "statuteCitation": "CA CCP § 231.7(e)(2); WA GR 37(h)(ii)",
+      "label": "Belief that law enforcement officers engage in racial profiling or criminal laws are enforced unfairly",
+      "riskLevel": "presumptively-invalid",
+      "keywords": [
+        "racial profiling",
+        "criminal laws unfairly enforced",
+        "systemic bias",
+        "police bias",
+        "unfair policing"
+      ],
+      "guidance": "Expressing concern about systemic inequality or profiling is presumptively invalid as a strike reason. Probe instead for case-specific inability to follow judicial instructions or weigh witness testimony."
+    },
+    {
+      "id": "close-relationship-arrested-convicted",
+      "statuteCitation": "CA CCP § 231.7(e)(3); WA GR 37(h)(iii)",
+      "label": "Having a close relationship with people stopped, arrested, or convicted of a crime",
+      "riskLevel": "presumptively-invalid",
+      "keywords": [
+        "brother was arrested",
+        "family member convicted",
+        "relative in prison",
+        "cousin arrested",
+        "friend was arrested",
+        "prior arrest in family",
+        "stopped by police"
+      ],
+      "guidance": "Family or close-circle law-enforcement contact is presumptively invalid under CCP § 231.7(e)(3) and GR 37(h)(iii)."
+    },
+    {
+      "id": "neighborhood-residence",
+      "statuteCitation": "CA CCP § 231.7(e)(4); WA GR 37(h)(iv)",
+      "label": "Prospective juror's neighborhood or residence in a 'high-crime' area",
+      "riskLevel": "presumptively-invalid",
+      "keywords": [
+        "high-crime neighborhood",
+        "high crime area",
+        "bad neighborhood",
+        "lives in a rough neighborhood",
+        "zip code",
+        "inner city neighborhood",
+        "low-income area"
+      ],
+      "guidance": "Geographic and neighborhood proxies correlate historically with race and socioeconomic status and are presumptively invalid."
+    },
+    {
+      "id": "having-child-outside-marriage",
+      "statuteCitation": "CA CCP § 231.7(e)(5); WA GR 37(h)(v)",
+      "label": "Marital status or having a child outside of marriage",
+      "riskLevel": "presumptively-invalid",
+      "keywords": [
+        "unmarried mother",
+        "unmarried parent",
+        "single mother",
+        "single parent",
+        "child outside marriage",
+        "never married"
+      ],
+      "guidance": "Family structure and marital status are presumptively invalid rationales."
+    },
+    {
+      "id": "receiving-state-benefits",
+      "statuteCitation": "CA CCP § 231.7(e)(6); WA GR 37(h)(vi)",
+      "label": "Receiving state or public assistance benefits",
+      "riskLevel": "presumptively-invalid",
+      "keywords": [
+        "public assistance",
+        "state benefits",
+        "welfare",
+        "food stamps",
+        "medicaid",
+        "government assistance"
+      ],
+      "guidance": "Receipt of public assistance is presumptively invalid as a peremptory strike rationale."
+    },
+    {
+      "id": "english-not-first-language",
+      "statuteCitation": "CA CCP § 231.7(e)(7); WA GR 37(h)(vii)",
+      "label": "Not being a native English speaker or speaking with an accent",
+      "riskLevel": "presumptively-invalid",
+      "keywords": [
+        "not a native english speaker",
+        "heavy accent",
+        "accent",
+        "english is second language",
+        "esl",
+        "broken english",
+        "limited english"
+      ],
+      "guidance": "Language background or accent is presumptively invalid unless the court determines the juror cannot meet statutory English comprehension standards for jury service."
+    },
+    {
+      "id": "ability-to-speak-another-language",
+      "statuteCitation": "CA CCP § 231.7(e)(8)",
+      "label": "Ability to speak another language",
+      "riskLevel": "presumptively-invalid",
+      "keywords": [
+        "speaks spanish",
+        "bilingual",
+        "fluent in another language",
+        "might translate testimony"
+      ],
+      "guidance": "Bilingual ability alone is presumptively invalid; courts instruct jurors to rely on the official court interpreter."
+    },
+    {
+      "id": "dress-attire-personal-appearance",
+      "statuteCitation": "CA CCP § 231.7(e)(9)",
+      "label": "Dress, attire, or personal appearance",
+      "riskLevel": "presumptively-invalid",
+      "keywords": [
+        "dressed casually",
+        "wearing a hoodie",
+        "unkempt appearance",
+        "tattoos",
+        "hairstyle",
+        "attire",
+        "personal appearance",
+        "sloppy dress"
+      ],
+      "guidance": "Subjective critiques of clothing, hair, or appearance are presumptively invalid under CCP § 231.7(e)(9)."
+    },
+    {
+      "id": "employment-in-field-or-lack-of-education",
+      "statuteCitation": "CA CCP § 231.7(e)(10)-(11)",
+      "label": "Employment in a field disproportionately associated with protected groups, or lack of employment / underemployment / lack of formal education",
+      "riskLevel": "presumptively-invalid",
+      "keywords": [
+        "unemployed",
+        "underemployed",
+        "lacks college degree",
+        "only high school education",
+        "not educated enough",
+        "social worker",
+        "teacher",
+        "postal worker",
+        "caregiver"
+      ],
+      "guidance": "Blanket occupational stereotypes or citing unemployment/education level without case-specific nexus are presumptively invalid or heavily scrutinized under CCP § 231.7(e)(10)-(11)."
+    },
+    {
+      "id": "lack-of-rapport-or-friendliness",
+      "statuteCitation": "CA CCP § 231.7(e)(12)",
+      "label": "Friendliness or apparent rapport with another juror of the same cognizable group",
+      "riskLevel": "presumptively-invalid",
+      "keywords": [
+        "friendly with another juror",
+        "chatting with juror",
+        "rapport with",
+        "bonded with"
+      ],
+      "guidance": "Perceived camaraderie with another prospective juror is presumptively invalid."
+    },
+    {
+      "id": "financial-hardship-or-transportation",
+      "statuteCitation": "CA CCP § 231.7(e)(13)",
+      "label": "Lack of reliable transportation or concern about financial hardship of jury service",
+      "riskLevel": "presumptively-invalid",
+      "keywords": [
+        "takes the bus",
+        "no car",
+        "public transit",
+        "financial hardship",
+        "worried about missing work"
+      ],
+      "guidance": "Hardship issues are handled by the court via hardship excusal, not via selective peremptory strikes."
+    }
+  ],
+  "behaviorAndDemeanorSafeguards": [
+    {
+      "id": "uncorroborated-demeanor",
+      "statuteCitation": "CA CCP § 231.7(g); WA GR 37(i)",
+      "label": "Uncorroborated body language, eye contact, tone, or inattentiveness",
+      "patterns": [
+        "refused eye contact",
+        "avoided eye contact",
+        "no eye contact",
+        "crossed arms",
+        "arms crossed",
+        "hostile posture",
+        "bad attitude",
+        "looked bored",
+        "seemed inattentive",
+        "rolling eyes",
+        "scowled",
+        "unfriendly demeanor",
+        "cold demeanor",
+        "bad vibe",
+        "gut feeling"
+      ],
+      "corroborationRequirement": "Historically associated with improper discrimination. Presumptively invalid unless (1) the trial judge or opposing counsel confirms on the record that the behavior occurred AND (2) counsel explains why the observed behavior matters to the specific case."
+    },
+    {
+      "id": "consultant-or-ai-scapegoating",
+      "statuteCitation": "ABA Formal Opinion 517 (July 9, 2025)",
+      "label": "Relying on 'jury consultant advice' or 'AI model score' instead of specific neutral record facts",
+      "patterns": [
+        "consultant recommended",
+        "jury consultant said",
+        "consultant flagged",
+        "ai score",
+        "algorithm recommended",
+        "predictive model flagged",
+        "model said to strike"
+      ],
+      "corroborationRequirement": "Explicitly insufficient under ABA Formal Opinion 517. Counsel and consultants must articulate specific, verifiable, non-discriminatory juror statements or questionnaire answers."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+name: "Modern Jury Guidance Ethics & Work-Product Scanner"
+description: "Run the 34-rule offline ethics, privilege, Batson/CA CCP § 231.7/GR 37, and methodology scanner with optional SARIF 2.1.0 output."
+author: "Modern Jury Guidance Contributors"
+branding:
+  icon: "shield"
+  color: "blue"
+
+inputs:
+  target-path:
+    description: "File or directory path to scan."
+    required: false
+    default: "."
+  format:
+    description: "Output format: text, json, markdown, or sarif."
+    required: false
+    default: "text"
+  sarif-file:
+    description: "Optional file path to write SARIF 2.1.0 output."
+    required: false
+    default: ""
+  fail-on-findings:
+    description: "Fail the workflow if any compliance finding is detected ('true' or 'false')."
+    required: false
+    default: "true"
+  min-score:
+    description: "Optional minimum readiness score (0-100) required to pass."
+    required: false
+    default: ""
+
+outputs:
+  score:
+    description: "Trial Ethics & Work-Product Readiness Score (0-100)."
+    value: ${{ steps.scan.outputs.score }}
+  grade:
+    description: "Letter grade (A+ through F)."
+    value: ${{ steps.scan.outputs.grade }}
+  findings:
+    description: "Number of compliance findings detected."
+    value: ${{ steps.scan.outputs.findings }}
+
+runs:
+  using: "composite"
+  steps:
+    - name: Run Modern Jury Guidance 34-Rule Scanner
+      id: scan
+      shell: bash
+      env:
+        DISABLE_TELEMETRY: "1"
+        INPUT_TARGET: ${{ inputs.target-path }}
+        INPUT_FORMAT: ${{ inputs.format }}
+        INPUT_SARIF_FILE: ${{ inputs.sarif-file }}
+        INPUT_FAIL_ON_FINDINGS: ${{ inputs.fail-on-findings }}
+        INPUT_MIN_SCORE: ${{ inputs.min-score }}
+      run: |
+        CLI="${{ github.action_path }}/skills/modern-jury-guidance/modern-jury.mjs"
+        TMP_JSON="$(mktemp)"
+        trap 'rm -f "$TMP_JSON"' EXIT
+        node "$CLI" ethics-scan "$INPUT_TARGET" --format json --out "$TMP_JSON" >/dev/null
+        SCORE=$(node -e 'const fs = require("node:fs"); const d = JSON.parse(fs.readFileSync(process.argv[1], "utf8")); console.log(d.score);' "$TMP_JSON")
+        GRADE=$(node -e 'const fs = require("node:fs"); const d = JSON.parse(fs.readFileSync(process.argv[1], "utf8")); console.log(d.grade);' "$TMP_JSON")
+        FINDINGS=$(node -e 'const fs = require("node:fs"); const d = JSON.parse(fs.readFileSync(process.argv[1], "utf8")); console.log(d.findings.length);' "$TMP_JSON")
+        echo "score=$SCORE" >> "$GITHUB_OUTPUT"
+        echo "grade=$GRADE" >> "$GITHUB_OUTPUT"
+        echo "findings=$FINDINGS" >> "$GITHUB_OUTPUT"
+
+        ARGS=("ethics-scan" "$INPUT_TARGET" "--format" "$INPUT_FORMAT")
+        if [ -n "$INPUT_SARIF_FILE" ]; then
+          node "$CLI" ethics-scan "$INPUT_TARGET" --format sarif --out "$INPUT_SARIF_FILE"
+        fi
+        if [ "$INPUT_FAIL_ON_FINDINGS" = "true" ]; then
+          ARGS+=("--fail-on-findings")
+        fi
+        if [ -n "$INPUT_MIN_SCORE" ]; then
+          ARGS+=("--min-score" "$INPUT_MIN_SCORE")
+        fi
+        node "$CLI" "${ARGS[@]}"
