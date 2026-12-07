@@ -39,7 +39,7 @@ function copyDirRecursive(srcDir: string, destDir: string): void {
     if (entry.isDirectory()) {
       copyDirRecursive(srcPath, destPath);
     } else if (entry.isFile()) {
-      fs.copyFileSync(srcPath, destPath);
+      fs.writeFileSync(destPath, fs.readFileSync(srcPath));
     }
   }
 }
@@ -96,9 +96,9 @@ runCli(process.argv.slice(2)).then((code) => {
   }
 
   // 3. Copy core SKILL.md
-  fs.copyFileSync(
-    path.join(repoRoot, "guides", "SKILL.md"),
-    path.join(coreSkillDir, "SKILL.md")
+  fs.writeFileSync(
+    path.join(coreSkillDir, "SKILL.md"),
+    fs.readFileSync(path.join(repoRoot, "guides", "SKILL.md"))
   );
 
   // 4. Copy bundled offline data so the skill pack is 100% self-contained when installed
@@ -118,7 +118,7 @@ runCli(process.argv.slice(2)).then((code) => {
     const srcSkill = path.join(repoRoot, "skills-src", pack, "SKILL.md");
     const destSkillDir = path.join(skillsDir, pack);
     fs.mkdirSync(destSkillDir, { recursive: true });
-    fs.copyFileSync(srcSkill, path.join(destSkillDir, "SKILL.md"));
+    fs.writeFileSync(path.join(destSkillDir, "SKILL.md"), fs.readFileSync(srcSkill));
   }
 
   return {
