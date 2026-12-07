@@ -27,7 +27,7 @@ Native `color-scheme: light dark` with explicit `[data-theme="light"]` and `[dat
 | `--ink-secondary` | `#4a5260` | Metadata, captions, secondary labels | **7.1:1** on `#ffffff` (>= 4.5:1) |
 | `--accent-navy` | `#1e3a5f` | Primary courtroom navy action & active state | **11.1:1** with white text |
 | `--accent-navy-hover` | `#162c49` | Deepened navy hover state | **13.5:1** |
-| `--accent-brass` | `#9a6700` | Burnished brass secondary highlight & caution | **4.9:1** on `#ffffff` |
+| `--accent-brass` | `#855700` | Burnished brass secondary highlight & caution | **5.9:1** on `#ffffff` |
 
 ### Dark Theme (Obsidian Courtroom Low-Glare)
 | Token | Hex | Role | Contrast |
@@ -46,7 +46,7 @@ Native `color-scheme: light dark` with explicit `[data-theme="light"]` and `[dat
 | Meaning | Light Ink | Light Surface | Dark Ink | Dark Surface |
 |---|---|---|---|---|
 | **Keep / Compliant / Pass** | `#0f5132` | `#e6f4ec` | `#7ee0a8` | `#102d1e` |
-| **Caution / Review / Watch** | `#9a6700` | `#fdf4e0` | `#f0c46c` | `#31250b` |
+| **Caution / Review / Watch** | `#855700` | `#fdf4e0` | `#f0c46c` | `#31250b` |
 | **Strike / Violation / High Risk** | `#991b1b` | `#fceaea` | `#f59b9b` | `#361414` |
 | **Alternate / Neutral Info** | `#1e3a5f` | `#eaf0f8` | `#9cc0ec` | `#14243b` |
 
@@ -56,18 +56,19 @@ Native `color-scheme: light dark` with explicit `[data-theme="light"]` and `[dat
 
 - **UI & Editorial Sans:** `system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif`
 - **Tabular Monospace (Data, Codes, Citations):** `ui-monospace, "Cascadia Code", "SF Mono", Consolas, Menlo, monospace`
-- **Prose Reading Measure:** `max-width: 68ch` on playbook articles and reference prose for comfortable reading without eye fatigue.
+- **Prose Reading Measure:** `max-width: 65ch` on playbook articles and reference prose for comfortable reading without eye fatigue.
 - **Tabular Numerals (`font-variant-numeric: tabular-nums`):** Mandatory on every readiness score (`0–100`), verdict percentage, damages figure, chi-square/Cramér's V metric, remaining strike counter, and juror seat number so numbers align vertically and never jitter when values change.
 
 ---
 
 ## 4. Layout, Responsive Discipline & Mobile-First Zero-Overflow
 
-- **Top Navigation:** Single-row sticky navigation bar switching cleanly between the 4 top-level modes:
-  1. **Courthouse Workbench** (5 subtabs: *Scrub Before AI*, *Mock Trial Analyzer*, *Live Voir Dire Strike Grid*, *SJQ & Survey Linter*, *Work-Product Builder*)
-  2. **50 Playbooks** (instant search, Case Phase & Category filters, sticky On-This-Page TOC, clickable cross-references, 1-click Copy-for-AI)
-  3. **Ethics & Statutes** (2026 ASTC / ABA 466 / 512 / 517 / CCP § 231.7 / GR 37 / FRCP 26 reference cards & presumptively invalid strike-reason lookup)
-  4. **34 Readiness Rules** (filterable catalog + live text ethics/privilege auditor)
+- **Top Navigation:** Single-row sticky translucent navigation bar (`backdrop-filter: blur(16px) saturate(160%)` with solid `prefers-reduced-transparency` fallback) switching cleanly between the 5 top-level modes plus Quick Jump (`Ctrl+K` / `/`):
+  1. **Overview** (welcoming editorial landing experience with live interactive engine previews for *Strike Guard*, *PII Scrub*, and *Mock Trial*, a 5-tool task launcher, an interactive 7-phase trial consulting lifecycle map, and direct reference links)
+  2. **Workbench** (5 subtabs: *Scrub Before AI*, *Mock Trial Analyzer*, *Live Voir Dire Strike Grid*, *SJQ & Survey Linter*, *Work-Product Builder*)
+  3. **Playbooks (50)** (instant search, Case Phase & Category filters, live match counts, sticky On-This-Page TOC, clickable cross-references, 1-click Copy-for-AI)
+  4. **Ethics** (2026 ASTC / ABA 466 / 512 / 517 / CCP § 231.7 / GR 37 / FRCP 26 reference cards & presumptively invalid strike-reason lookup)
+  5. **Auditor (34)** (live text ethics/privilege auditor + filterable 34-rule catalog)
 - **Zero Horizontal Overflow Guarantee:** `document.documentElement.scrollWidth === window.innerWidth` (`0px` overflow) at desktop (`1280x800`) and mobile (`390x844`) across every tab and subtab.
 - **Mobile (`<= 768px`) Ergonomics:**
   - Single-row horizontally scrollable sticky tab strip (`overflow-x: auto; scrollbar-width: none`) without wrapping into tall multi-line bars.
@@ -78,12 +79,14 @@ Native `color-scheme: light dark` with explicit `[data-theme="light"]` and `[dat
 
 ---
 
-## 5. Motion Craft & Accessibility
+## 5. Motion Craft, Touch Fidelity & Accessibility
 
-- **Calibrated Ease-Out Curves:** Inspired by Emil Kowalski's interaction craft—snappy, physical `cubic-bezier(0.22, 1, 0.36, 1)` over `160ms–220ms` applied strictly to explicit properties (`background-color`, `border-color`, `color`, `transform`, `opacity`).
-- **Strict Ban on `transition: all`:** Every CSS transition explicitly names its animated properties to avoid layout thrashing and unintended visual artifacts.
-- **Reduced Motion:** Full `@media (prefers-reduced-motion: reduce)` override collapses transition and animation durations to `0.01ms`.
-- **Keyboard & Screen Reader Accessibility:** Visible `2px solid var(--accent-navy)` `:focus-visible` outlines, semantic landmarks (`<header>`, `<nav>`, `<main>`, `<aside>`, `<footer>`), `role="tablist"` / `role="tab"` / `aria-selected` / `aria-live="polite"` status announcements, and zero reliance on `innerHTML` (100% DOM node construction via `document.createElement` and `textContent`).
+- **Calibrated Easing Triad:** Inspired by Emil Kowalski's interaction craft—strong custom curves (`--ease-out: cubic-bezier(0.23, 1, 0.32, 1)` for entrances/presses/exits, `--ease-in-out: cubic-bezier(0.77, 0, 0.175, 1)` for on-screen state morphs such as the `clip-path` segmented switcher, and `--ease-drawer: cubic-bezier(0.32, 0.72, 0, 1)`), with UI transitions under `250ms` and Sonner-style interruptible toasts at `400ms ease`.
+- **Frequency-Gated Motion & Press Feedback:** Pressable controls respond immediately on `:active` (`transform: scale(0.97)`), keyboard-triggered Quick Jump (`Ctrl+K` / `/`) opens instantaneously with `0ms` duration, and hero choreography runs once on initial entry without blocking interaction.
+- **Mobile-Native & Zero-CLS Floor:** Capability-gated hover rules (`@media (hover: hover) and (pointer: fine)`), `touch-action: manipulation`, `viewport-fit=cover` safe-area padding, synchronized `<meta name="theme-color">`, `scrollbar-gutter: stable`, widest-label stacked copy buttons (`.btn-label-stack`), and `user-select: none` scoped strictly to controls.
+- **Strict Ban on `transition: all`:** Every CSS transition explicitly names its animated properties (`transform`, `opacity`, `clip-path`, `background-color`, `border-color`, `color`) to avoid layout thrashing and unintended visual artifacts.
+- **Reduced Motion & Transparency:** `@media (prefers-reduced-motion: reduce)` preserves gentle `150ms–160ms` opacity transitions while removing positional/scale movement; `@media (prefers-reduced-transparency: reduce)` switches sticky chrome to solid opaque surfaces.
+- **Keyboard & Screen Reader Accessibility:** Visible `2px solid var(--accent-navy)` `:focus-visible` outlines, semantic landmarks (`<header>`, `<nav>`, `<main>`, `<aside>`, `<footer>`), `role="tablist"` / `role="tab"` / `aria-selected` / `aria-live="polite"` status announcements, `Intl.PluralRules` count formatting, and zero reliance on `innerHTML` (100% DOM node construction via `document.createElement` and `textContent`).
 
 ---
 
