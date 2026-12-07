@@ -49,7 +49,7 @@ jobs:
 
       - name: Verify generated skills/ and docs/ match source cleanly
         if: matrix.os == 'ubuntu-latest' && matrix.node-version == '22'
-        run: git diff --ignore-cr-at-eol --exit-code -- skills/ docs/
+        run: git -c core.fileMode=false diff --ignore-cr-at-eol --exit-code -- skills/ docs/
 
       - name: Run self-repo 34-rule ethics & neutrality scan (must score 100/100 A+)
         run: node skills/modern-jury-guidance/modern-jury.mjs ethics-scan . --fail-on-findings
